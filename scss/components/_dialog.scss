@@ -1,0 +1,71 @@
+//
+// Base styles
+//
+
+
+
+dialog {
+  z-index: 999;
+  padding:20px;
+  visibility: hidden;
+  max-width: 90%;
+  min-width:340px;
+  top:0;
+  background-color: var(--bg-color-base);
+  box-shadow: 0 4px 8px rgba(#000, 0.1);
+  font-size: $font-size-base;
+  color: var(--text-color-base);
+  border:1px solid var(--border-color-default);
+  border-radius: $border-radius-base; // from: _base-settings.scss
+
+  img{
+    max-width:100%;
+  }
+}
+dialog[open]{
+  visibility: visible;
+}
+dialog::backdrop {
+  background: rgba(0, 0, 0, 0.5);
+  //backdrop-filter: blur(4px);
+}
+
+.btn-close-dialog{
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  user-select: none;
+  float:right; 
+  position: absolute;
+  right:0; top:0; 
+  margin:8px;
+  padding:4px;
+  min-width: 32px; 
+  height: 32px;
+  color:var(--text-color-secondary);
+  background-color: transparent;
+  border:0;
+  border-radius: $border-radius-base;
+  svg, .icon, img{
+    max-width: 20px; max-height: 20px;
+    min-width: 16px; min-height: 16px;
+  }
+  &:hover{
+    background-color: var(--alpha-2);
+    text-decoration: none;
+  }
+  &:active{  
+    transform: translateY(1px);
+    box-shadow:0 3px 6px hsla(0, 0%, 25%, 0.2) inset;
+  }
+}
+
+.overlay, .backdrop{
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 99;
+    background-color: rgba(#000, 0.5);
+}

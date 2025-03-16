@@ -1,0 +1,43 @@
+
+//  Semantic names for colors: property
+/// To change colors of text go to _root-variables.scss 
+.text-base{ color: var(--text-color-base); }
+.text-secondary{ color: var(--text-color-secondary); }
+.text-muted{ color: var(--text-color-muted);  }
+.text-dark{ color:#000; }
+.text-black{ color:#000; }
+.text-white{ color:#fff; }
+.text-inherit{ color:inherit; }
+.text-initial{ color:initial; }
+
+.hover\:text-base:hover{ color: var(--text-color-base); }
+.hover\:text-secondary:hover{ color: var(--text-color-secondary); }
+.hover\:text-muted:hover{ color: var(--text-color-muted);  }
+.hover\:text-dark:hover{ color:#000; }
+.hover\:text-black:hover{ color:#000; }
+.hover\:text-white:hover{ color:#fff; }
+.hover\:text-inherit{ color:inherit; }
+.hover\:text-initial{ color:initial; }
+
+.group:hover .group-hover\:text-base{ color: var(--text-color-base); }
+.group:hover .group-hover\:text-secondary{ color: var(--text-color-secondary); }
+.group:hover .group-hover\:text-muted{ color: var(--text-color-muted);  }
+.group:hover .group-hover\:text-dark{ color:#000; }
+.group:hover .group-hover\:text-black{ color:#000; }
+.group:hover .group-hover\:text-white{ color:#fff; }
+.group:hover .group-hover\:text-inherit{ color:inherit; }
+.group:hover .group-hover\:text-initial{ color:initial; }
+
+
+// Generate classes for text colors based on color list in theme.scss 
+@each $color, $shades in $colors_list {
+
+  // Genarate text colors with only single shade: 600 lightmode / 700 darkmode 
+  // For ex. .text-primary{ color:var(--text-color-primary) } .text-red{ color:var(--text-color-red) }
+  .text-#{$color} { color: var(--text-color-#{$color}) !important };
+  .hover\:text-#{$color}:hover { color:var(--text-color-#{$color}) !important; }
+  .group:hover .group-hover\:text-#{$color} { color:var(--text-color-#{$color}) !important; }
+
+}
+
+

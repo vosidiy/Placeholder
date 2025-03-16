@@ -1,0 +1,35 @@
+
+// *********************************** //
+// *********************************** //
+////////// DEFAULT OR LIGHT THEME START ///
+
+:root{
+
+  // Generates a list of css variables for default-light mode
+  // For ex --neutral-0:#fff; --neutral-200:#e2e8f0;
+  @each $color, $shades in $colors_list {
+    @each $shade, $value in $shades {
+      --#{$color}-#{$shade}: #{$value};
+    }
+  }
+
+  // Genarate text colors with single shade (600), It is used in text-color.scss
+  // Ex: --text-color-primary: var(--primary-600); --text-color-green: var(--green-600);
+  @each $color, $shades in $colors_list {
+    --text-color-#{$color}: var(--#{$color}-600);
+  }
+
+  // SEMANIC (ALIAS) COLOR VARIABLES FOR LIGHT-MODE
+  --alpha-1: rgba(0,20,60,.06);
+  --alpha-2: rgba(0,20,60,.10);
+  --alpha-3: rgba(0,20,60,.15);
+  --bg-color-base: #fff;
+  --bg-color-secondary: var(--neutral-100);
+  --border-color-weak: var(--neutral-100);
+  --border-color-default: var(--neutral-200);
+  --border-color-strong: var(--neutral-400);
+  --text-color-base: #000;
+  --text-color-secondary: var(--neutral-500);
+  --text-color-muted: var(--neutral-400);
+
+}

@@ -1,0 +1,54 @@
+.badge {
+  
+  --badge-text-color: inherit;
+  --badge-bg: var(--neutral-300);
+  --badge-border: transparent;
+
+  color: var(--badge-text-color);
+  background-color: var(--badge-bg);
+  border:1px solid var(--badge-border);
+  font-weight: 500;
+  font-size: 0.9rem;
+  display: inline-flex;
+  align-items: center;
+  gap:4px;
+  padding:4px 8px;
+  line-height: 1;
+  text-align: center;
+  white-space: nowrap;
+  vertical-align: baseline;
+  border-radius:16px;
+  min-height: 28px;
+
+  svg, img, .icon{
+    width: 18px; height: 18px;
+  }
+}
+
+.badge:empty { display: none; }
+
+.badge-green{
+  --badge-bg: var(--green-100);
+  --badge-text-color: var(--text-color-green);
+  --badge-border: var(--green-300);
+}
+.badge-orange{
+  --badge-bg: var(--orange-100);
+  --badge-text-color: var(--text-color-orange);
+  --badge-border: var(--orange-300);
+}
+.badge-red{
+  --badge-bg: var(--red-100);
+  --badge-text-color: var(--text-color-red);
+  --badge-border: var(--red-300);
+}
+.badge-blue{
+  --badge-bg: var(--blue-100);
+  --badge-text-color: var(--text-color-blue);
+  --badge-border: var(--blue-300);
+}
+.badge-neutral{
+  --badge-bg: var(--neutral-200);
+  --badge-text-color: var(--text-color-secondary);
+  --badge-border: var(--neutral-300);
+}

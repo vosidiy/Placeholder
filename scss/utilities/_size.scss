@@ -1,0 +1,120 @@
+$size_map: (
+  "auto": auto,
+  "0": 0,
+  "1": 4px,
+  "2": 8px,
+  "3": 12px,
+  "4": 16px,
+  "5": 20px,
+  "6": 24px,
+  "7": 28px,
+  "8": 32px,
+  "9": 36px,
+  "10": 40px,
+  "11": 44px,
+  "12": 48px,
+  "14": 56px,
+  "16": 64px,
+  "18": 72px,
+  "20": 80px,
+  "25": 100px,
+  "30": 120px,
+  "35": 140px,
+  "40": 160px,
+  "45": 180px,
+  "50": 200px,
+  "55": 220px,
+  "60": 240px,
+  "65": 260px,
+  "70": 280px,
+  "75": 300px,
+  "80": 320px,
+  "85": 340px,
+  "90": 360px,
+  "95": 380px,
+  "100": 400px,
+  "full": 100%,
+);
+
+$size_map_percent:(
+  "10": 10%,
+  "20": 20%,
+  "30": 30%,
+  "40": 40%,
+  "50": 50%,
+  "60": 60%,
+  "70": 70%,
+  "80": 80%,
+  "90": 90%,
+  "100": 100%,
+);
+
+
+
+// Full sizes of screen
+.w-100vw { width: 100vw;}
+.h-100vh { height: 100vh;}
+.min-w-100vw {min-width: 100vw;}
+.min-h-100vh {min-height: 100vh;}
+.max-w-fit { max-width: fit-content}
+.max-w-min { max-width: min-content;}
+.max-w-max {max-width: max-content;}
+
+// Generate custom size based on inline css variable
+// Ex: <div class="w-custom" style="--w:700px">
+.w-custom{width:var(--w, initial) }
+.h-custom{height:var(--h, initial) }
+.min-w-custom{min-width:var(--min-w, initial) }
+.max-w-custom{max-width:var(--max-w, initial) }
+
+
+// * Generates sizes in px, for ex:
+// .w-1{width:4px}
+@each $name, $value in $size_map {
+  .w-#{$name} { width: #{$value}; }
+  .h-#{$name} { height: #{$value};  }
+  .min-w-#{$name} { min-width: #{$value}; }
+  .max-w-#{$name} { max-width: #{$value}; }  
+  .min-h-#{$name} {  min-height: #{$value};  }
+  .max-h-#{$name} {  max-height: #{$value};  }
+}
+
+// * Generates sizes in % percent:
+// .w-10%{width:10%}
+@each $name, $value in $size_map_percent {
+  .w-#{$name}\% { width: #{$value}; }
+  .h-#{$name}\% { height: #{$value}; }
+  .min-w-#{$name}\% { min-width: #{$value}; }
+  .max-w-#{$name}\% { max-width: #{$value}; }
+  .min-h-#{$name}\% { min-height: #{$value}; }
+  .max-h-#{$name}\% { max-height: #{$value}; }
+}
+
+// Generate responsive utility classes
+// breakpoints can be changed from base-settings.scss
+@each $breakpoint, $screen_size in $breakpoints {
+  
+  @media ($screen_size){
+    
+    // breakpoinst styles
+    @each $name, $value in $size_map {
+      .#{$breakpoint}\:w-#{$name} { width: #{$value}!important; }
+      .#{$breakpoint}\:h-#{$name} { height: #{$value}!important; }
+      .#{$breakpoint}\:min-w-#{$name} {  min-width: #{$value}!important; }
+      .#{$breakpoint}\:max-w-#{$name} {  max-width: #{$value}!important; }
+      .#{$breakpoint}\:min-h-#{$name} {  min-height: #{$value}!important;  }
+      .#{$breakpoint}\:max-h-#{$name} {  max-height: #{$value}!important;  }
+    }
+
+    @each $name, $value in $size_map_percent {
+      .#{$breakpoint}\:w-#{$name}\% { width: #{$value}!important; }
+      .#{$breakpoint}\:h-#{$name}\% { height: #{$value}!important; }
+      .#{$breakpoint}\:min-w-#{$name}\% { min-width: #{$value}!important; }
+      .#{$breakpoint}\:max-w-#{$name}\% { max-width: #{$value}!important; }
+      .#{$breakpoint}\:min-h-#{$name}\% { min-height: #{$value}!important; }
+      .#{$breakpoint}\:max-h-#{$name}\% { max-height: #{$value}!important; }
+    }
+    // end breakpoint
+  }
+}
+
