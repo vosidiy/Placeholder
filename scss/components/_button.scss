@@ -7,7 +7,7 @@
 .btn{ 
   // scss-docs-start btn-css-vars
   --btn-size-sm: 32px;
-  --btn-size-md: 38px;
+  --btn-size-md: 36px;
   --btn-size-lg: 44px;
   --btn-padding-x: 12px;
   --btn-padding-y: 6px;
@@ -135,8 +135,8 @@
 // Other styles of button 
 // Semantic names for buttons
 .btn-default{
-  --btn-bg: var(--bg-color-raised);
-  --btn-bg-hover: var(--bg-color-raised);
+  --btn-bg: var(--bg-color-base);
+  --btn-bg-hover: var(--bg-color-base);
   --btn-text-color: var(--text-color-base);
   --btn-border-color: var(--neutral-300);
   --btn-border-hover-color: var(--neutral-400);
