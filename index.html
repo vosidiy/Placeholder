@@ -37,7 +37,7 @@
 					</div>
           
           <div class="lg:col-3 d-none md:d-block text-right">
-            <a href="#" class="btn btn-default rounded-pill">Contact</a>
+            <a href="mailto:info@placehold.net" class="btn btn-default rounded-pill">info@placehold.net</a>
           </div>
         </nav>
     </div> <!-- container.// -->
@@ -55,13 +55,13 @@
 			<div class="mx-auto mt-8"  style="max-width: 400px;">
 				
 				<div class="d-flex mb-2">
-					<input type="text" readonly class="form-control bg-white border-right-0  rounded-right-0" value="https://placehold.net/basic.svg">
-					<button class="btn btn-default text-primary rounded-left-0">Copy URL (SVG)</button>
+					<input id="basic_svg" type="text" readonly class="form-control bg-white border-right-0  rounded-right-0" value="https://placehold.net/basic.svg">
+					<button data-clipboard-action="copy" data-clipboard-target="#basic_svg" class="btn btn-default text-primary rounded-left-0">Copy URL (SVG)</button>
 				</div>
 
 				<div class="d-flex mb-2">
-					<input type="text" readonly class="form-control bg-white border-right-0 rounded-right-0" value="https://placehold.net/basic.png">
-					<button class="btn btn-default text-primary rounded-left-0">Copy URL (PNG)</button>
+					<input id="basic_png" type="text" readonly class="form-control bg-white border-right-0 rounded-right-0" value="https://placehold.net/basic.png">
+					<button data-clipboard-action="copy" data-clipboard-target="#basic_png" class="btn btn-default text-primary rounded-left-0">Copy URL (PNG)</button>
 				</div>
 				<p class="text-center text-secondary">Image size 600x600</p>
 			</div>
@@ -76,51 +76,51 @@
 
 		<div class="row gap-10 mb-10">
 			<aside class="md:col-6">
-				<img src="default.svg" width="100%"  class="mb-4" style="height: 100%; object-fit: cover;">
+				<img src="default.svg" width="100%"  class="mobile:mb-8" style="height: 100%; object-fit: cover;">
 			</aside>
 			<aside class="md:col-6">
 
-				<h4 class="mb-4">More sizes</h4>
+				<h4 class="mb-4 mt-2">More sizes</h4>
 				<!-- links	 -->
 
 
-				<label for="" class="mb-2">PNG square </label>
+				<label for="" class="mb-2">Square </label>
 				<div class="d-flex mb-2" style="max-width: 600px;">
 					<span class="bg-neutral-200 min-w-auto w-auto readonly text-secondary form-control border-right-0 rounded-right-0">400x400</span>
-					<input type="text" readonly class="form-control border-right-0 rounded-0" value="https://placehold.net/400x400.png">
-					<button class="btn btn-default text-primary rounded-left-0">Copy URL</button>
+					<input id="url_1" type="text" readonly class="form-control border-right-0 rounded-0" value="https://placehold.net/400x400.png">
+					<button data-clipboard-action="copy" data-clipboard-target="#url_1" class="btn btn-default text-primary rounded-left-0">Copy URL</button>
 				</div>
 
 				<div class="d-flex mb-7" style="max-width: 600px;">
 					<span class="bg-neutral-200 min-w-auto w-auto readonly text-secondary form-control border-right-0 rounded-right-0">600x600</span>
-					<input type="text" readonly class="form-control border-right-0 rounded-0" value="https://placehold.net/600x600.png">
-					<button class="btn btn-default text-primary rounded-left-0">Copy URL</button>
+					<input id="url_2" type="text" readonly class="form-control border-right-0 rounded-0" value="https://placehold.net/600x600.png">
+					<button data-clipboard-action="copy" data-clipboard-target="#url_2" class="btn btn-default text-primary rounded-left-0">Copy URL</button>
 				</div>
 
-				<label for="" class="mb-2">PNG portrait </label>
+				<label for="" class="mb-2">Portrait (vertical)</label>
 				<div class="d-flex mb-2" style="max-width: 600px;">
 					<span class="bg-neutral-200 min-w-auto w-auto readonly text-secondary form-control border-right-0 rounded-right-0">400x600</span>
-					<input type="text" readonly class="form-control border-right-0 rounded-0" value="https://placehold.net/400x600.png">
-					<button class="btn btn-default text-primary rounded-left-0">Copy URL</button>
+					<input id="url_3" type="text" readonly class="form-control border-right-0 rounded-0" value="https://placehold.net/400x600.png">
+					<button data-clipboard-action="copy" data-clipboard-target="#url_3" class="btn btn-default text-primary rounded-left-0">Copy URL</button>
 				</div>
 
 				<div class="d-flex mb-7" style="max-width: 600px;">
 					<span class="bg-neutral-200 min-w-auto w-auto readonly text-secondary form-control border-right-0 rounded-right-0">600x800</span>
-					<input type="text" readonly class="form-control border-right-0 rounded-0" value="https://placehold.net/600x800.png">
-					<button class="btn btn-default text-primary rounded-left-0">Copy URL</button>
+					<input id="url_4" type="text" readonly class="form-control border-right-0 rounded-0" value="https://placehold.net/600x800.png">
+					<button data-clipboard-action="copy" data-clipboard-target="#url_4" class="btn btn-default text-primary rounded-left-0">Copy URL</button>
 				</div>
 
-				<label for="" class="mb-2">PNG landscape </label>
+				<label for="" class="mb-2">Landscape (wide)</label>
 				<div class="d-flex mb-2" style="max-width: 600px;">
 					<span class="bg-neutral-200 min-w-auto w-auto readonly text-secondary form-control border-right-0 rounded-right-0">600x400</span>
-					<input type="text" readonly class="form-control border-right-0 rounded-0" value="https://placehold.net/600x400.png">
-					<button class="btn btn-default text-primary rounded-left-0">Copy URL</button>
+					<input id="url_5" type="text" readonly class="form-control border-right-0 rounded-0" value="https://placehold.net/600x400.png">
+					<button data-clipboard-action="copy" data-clipboard-target="#url_5" class="btn btn-default text-primary rounded-left-0">Copy URL</button>
 				</div>
 
 				<div class="d-flex" style="max-width: 600px;">
 					<span class="bg-neutral-200 min-w-auto w-auto readonly text-secondary form-control border-right-0 rounded-right-0">800x600</span>
-					<input type="text" readonly class="form-control border-right-0 rounded-0" value="https://placehold.net/800x600.png">
-					<button class="btn btn-default text-primary rounded-left-0">Copy URL</button>
+					<input id="url_6" type="text" readonly class="form-control border-right-0 rounded-0" value="https://placehold.net/800x600.png">
+					<button data-clipboard-action="copy" data-clipboard-target="#url_6" class="btn btn-default text-primary rounded-left-0">Copy URL</button>
 				</div>
 
 				
@@ -135,7 +135,7 @@
 		<h4>HTML code for better image placement</h4>
 
 
-<h6 class="my-3">Responsive image (Showing based on screen size)</h6>
+<p class="my-3">Responsive image (Showing based on screen size)</p>
 
 <pre><code class="border lang-html"><span class="hljs-tag">&lt;<span class="hljs-name">picture</span>&gt;</span>
 	<span class="hljs-tag">&lt;<span class="hljs-name">source</span> <span class="hljs-attr">media</span>=<span class="hljs-string">"(min-width:1024px)"</span> <span class="hljs-attr">srcset</span>=<span class="hljs-string">"600x800.png"</span>&gt;</span>
@@ -144,7 +144,7 @@
 <span class="hljs-tag">&lt;/<span class="hljs-name">picture</span>&gt;</span>
 </code></pre>
 		
-<h6 class="my-3">Showing based on screen density</h6>
+<p class="my-3">Showing based on screen density</p>
 
 <pre><code class="lang-html">&lt;<span class="hljs-selector-tag">img</span> src=<span class="hljs-string">"img/600x400.png"</span> alt=<span class="hljs-string">"My photo"</span> <span class="hljs-attribute">width</span>=<span class="hljs-string">"600"</span> height=<span class="hljs-string">"400"</span> srcset=<span class="hljs-string">"img/600x400.png 1x, img/1200x800.png 2x"</span>&gt;
 </code></pre>
@@ -156,32 +156,41 @@
 
 		<h4 class="my-8">Other styles</h4>
 		
-		<div class="row row-cols-4 gap-rows-5">
+		<div class="row lg:gap-8 lg:row-cols-5 md:row-cols-4 row-cols-2 gap-rows-5">
+			
 			<figure>
 				<img src="shape.svg" alt="">
-				<figcaption>
-					Get link
+				<figcaption class="mt-2">
+					<a href="#" class="link">Download (6 sizes)</a>
 				</figcaption>
 			</figure>
 
 			<figure>
 				<img src="product.svg" alt="">
-				<figcaption>
-					Get link
+				<figcaption class="mt-2">
+					<a href="#" class="link">Download (6 sizes)</a>
 				</figcaption>
 			</figure>
 
 			<figure>
+				<img src="building.svg" alt="">
+				<figcaption class="mt-2">
+					<a href="#" class="link">Download (6 sizes)</a>
+				</figcaption>
+			</figure>
+
+
+			<figure>
 				<img src="book.svg" alt="">
-				<figcaption>
-					Get link
+				<figcaption class="mt-2">
+					<a href="#" class="link">Download (6 sizes)</a>
 				</figcaption>
 			</figure>
 
 			<figure>
 				<img src="map.png" alt="">
-				<figcaption>
-					Get link
+				<figcaption class="mt-2">
+					<a href="#" class="link">Download (6 sizes)</a>
 				</figcaption>
 			</figure>
 
@@ -190,65 +199,60 @@
 		<br>
 		<hr>
 
-		<h4 class="mb-5">Colorful images</h4>
+		<h4 class="my-8">Colorful images</h4>
 		
-		<div class="row row-cols-4 gap-rows-5">
+		<div class="row lg:gap-8  lg:row-cols-5 md:row-cols-4 row-cols-2 gap-rows-5">
 
 			<figure>
 				<img src="1.png" alt="">
-				<figcaption>
-					Get link
+				<figcaption class="mt-2">
+					<a href="#" class="link">Download (6 sizes)</a>
 				</figcaption>
 			</figure>
 
 			<figure>
 				<img src="2.png" alt="">
-				<figcaption>
-					Get link
+				<figcaption class="mt-2">
+					<a href="#" class="link">Download  (6 sizes)</a>
 				</figcaption>
 			</figure>
 
 			<figure>
 				<img src="3.png" alt="">
-				<figcaption>
-					Get link
+				<figcaption class="mt-2">
+					<a href="#" class="link">Download (6 sizes)</a>
 				</figcaption>
 			</figure>
 
 			<figure>
 				<img src="4.png" alt="">
-				<figcaption>
-					Get link
+				<figcaption class="mt-2">
+					<a href="#" class="link">Download (6 sizes)</a>
 				</figcaption>
 			</figure>
 
 			<figure>
 				<img src="5.png" alt="">
-				<figcaption>
-					Get link
+				<figcaption class="mt-2">
+					<a href="#" class="link">Download (6 sizes)</a>
 				</figcaption>
 			</figure>
 
 			<figure>
 				<img src="6.png" alt="">
-				<figcaption>
-					Get link
+				<figcaption class="mt-2">
+					<a href="#" class="link">Download (6 sizes)</a>
 				</figcaption>
 			</figure>
 
 			<figure>
 				<img src="7.png" alt="">
-				<figcaption>
-					Get link
+				<figcaption class="mt-2">
+					<a href="#" class="link">Download (6 sizes)</a>
 				</figcaption>
 			</figure>
 
-			<figure>
-				<img src="map.png" alt="">
-				<figcaption>
-					Get link
-				</figcaption>
-			</figure>
+			
 
 		</div>
 
@@ -256,29 +260,41 @@
 </section>
 
 <section class="py-16 lg:py-20" id="about">
-	<div class="container mx-auto" style="max-width: 720px;">
-		<article class="lg:mr-10">
+	<div class="container mx-auto" style="max-width: 920px;">
+		<article class="article-wrap">
 			<h4 class="my-3">
 				What is placeholder image?
 			</h4>
 			<hr>
+			<p>Placeholder photos are used by designers or developers to visualize a design or layout before the final image is replaced.
+			</p>
 			<p>
-					This is demo text about complete overview of your business performance with one-click reporting built for ease of use right into the interface.
+				A placeholder image is essentially a substitute image used in website or application design while the actual images are being created or are not yet available. They serve a few key purposes:   				
 			</p>
 			<ul class="list-check mt-4 mb-4">
 				<li>
-					Great feature name for lorem ipsum goes here
+					<h6>Layout and Design:</h6> 
+					<p>Placeholder photos help visualize the final layout of your future website or app, ensuring that image spaces are properly allocated.
+						This allows designers and developers to test how the design will look with images of different sizes and aspect ratios. </p>
 				</li>
 				<li>
-					Track payments and all financial reports
+					<h6>Performance:</h6>
+					<p>Using lightweight placeholder images can improve page loading speed, especially during development when high-resolution images might slow things down.</p>
 				</li>
 				<li>
-					All information about students and their progress
+					<h6>Content Planning:</h6>
+					<p>They help to indicate where images will be placed, making it easier to plan the content and flow of the page.</p>
 				</li>
 				<li>
-					Save time with improved operational efficiency
+					<h6>Testing Responsiveness:</h6>
+					<p>With the increasing importance of responsive design, designers need to ensure that images look good on all devices.
+						Placeholder images allow them to test how images will resize and adapt to different screen sizes.
+						</p>
 				</li>
 			</ul>
+
+			
+			Feel free to <a class="link" href="mailto:info@placehold.net">give your feedback </a> on our placeholder images
 		</article>
 	</div>  <!-- container.// -->
 </section>
@@ -292,10 +308,14 @@
 		</div><!-- //container -->
 	</footer>
 
+<script src="https://cdn.jsdelivr.net/npm/clipboard@2.0.11/dist/clipboard.min.js"></script>
+<script>
+	new ClipboardJS('.btn');
+	
+</script>
+
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/a11y-light.min.css">
 
-
-<script>hljs.highlightAll();</script>
 
 </body>
 </html>
