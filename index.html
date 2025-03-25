@@ -71,7 +71,7 @@
 </section>
 
 
-<section class="py-20 bg-neutral-50">
+<section class="py-20">
 	<div class="container">
 
 		<div class="row gap-10 mb-10">
@@ -82,8 +82,6 @@
 
 				<h4 class="mb-4 mt-2">More sizes</h4>
 				<!-- links	 -->
-
-
 				<label for="" class="mb-2">Square </label>
 				<div class="d-flex mb-2" style="max-width: 600px;">
 					<span class="bg-neutral-200 min-w-auto w-auto readonly text-secondary form-control border-right-0 rounded-right-0">400x400</span>
@@ -122,9 +120,6 @@
 					<input id="url_6" type="text" readonly class="form-control border-right-0 rounded-0" value="https://placehold.net/800x600.png">
 					<button data-clipboard-action="copy" data-clipboard-target="#url_6" class="btn btn-default text-primary rounded-left-0">Copy URL</button>
 				</div>
-
-				
-
 				<!-- links .//end	 -->
 				
 			</aside>
@@ -132,36 +127,15 @@
 
 		<hr>
 
-		<h4>HTML code for better image placement</h4>
-
-
-<p class="my-3">Responsive image (Showing based on screen size)</p>
-
-<pre><code class="border lang-html"><span class="hljs-tag">&lt;<span class="hljs-name">picture</span>&gt;</span>
-	<span class="hljs-tag">&lt;<span class="hljs-name">source</span> <span class="hljs-attr">media</span>=<span class="hljs-string">"(min-width:1024px)"</span> <span class="hljs-attr">srcset</span>=<span class="hljs-string">"600x800.png"</span>&gt;</span>
-	<span class="hljs-tag">&lt;<span class="hljs-name">source</span> <span class="hljs-attr">media</span>=<span class="hljs-string">"(min-width:620px)"</span> <span class="hljs-attr">srcset</span>=<span class="hljs-string">"400x600.png"</span>&gt;</span>
-	<span class="hljs-tag">&lt;<span class="hljs-name">img</span> <span class="hljs-attr">src</span>=<span class="hljs-string">"basic.png"</span> <span class="hljs-attr">alt</span>=<span class="hljs-string">"Flowers"</span> <span class="hljs-attr">style</span>=<span class="hljs-string">"width:auto;"</span>&gt;</span>
-<span class="hljs-tag">&lt;/<span class="hljs-name">picture</span>&gt;</span>
-</code></pre>
-		
-<p class="my-3">Showing based on screen density</p>
-
-<pre><code class="lang-html">&lt;<span class="hljs-selector-tag">img</span> src=<span class="hljs-string">"img/600x400.png"</span> alt=<span class="hljs-string">"My photo"</span> <span class="hljs-attribute">width</span>=<span class="hljs-string">"600"</span> height=<span class="hljs-string">"400"</span> srcset=<span class="hljs-string">"img/600x400.png 1x, img/1200x800.png 2x"</span>&gt;
-</code></pre>
-
-
-		
-		<hr>
-
 
 		<h4 class="my-8">Other styles</h4>
 		
 		<div class="row lg:gap-8 lg:row-cols-5 md:row-cols-4 row-cols-2 gap-rows-5">
 			
-			<figure>
-				<img src="shape.svg" alt="">
+			<figure onclick="open_dialog('dialog_shape')">
+				<img src="shape.svg" class="cursor-pointer hover:opacity-80 hover:border" alt="">
 				<figcaption class="mt-2">
-					<a href="#" class="link">Download (6 sizes)</a>
+					<a href="javascript:void(0)" class="link">Download (6 sizes)</a>
 				</figcaption>
 			</figure>
 
@@ -193,7 +167,6 @@
 					<a href="#" class="link">Download (6 sizes)</a>
 				</figcaption>
 			</figure>
-
 		</div>
 
 		<br>
@@ -202,7 +175,6 @@
 		<h4 class="my-8">Colorful images</h4>
 		
 		<div class="row lg:gap-8  lg:row-cols-5 md:row-cols-4 row-cols-2 gap-rows-5">
-
 			<figure>
 				<img src="1.png" alt="">
 				<figcaption class="mt-2">
@@ -237,65 +209,71 @@
 					<a href="#" class="link">Download (6 sizes)</a>
 				</figcaption>
 			</figure>
-
-			<figure>
-				<img src="6.png" alt="">
-				<figcaption class="mt-2">
-					<a href="#" class="link">Download (6 sizes)</a>
-				</figcaption>
-			</figure>
-
-			<figure>
-				<img src="7.png" alt="">
-				<figcaption class="mt-2">
-					<a href="#" class="link">Download (6 sizes)</a>
-				</figcaption>
-			</figure>
-
 			
-
 		</div>
+
+	<br>
+	<hr>
+	<h4 class="my-8">HTML code for better image placement</h4>
+
+	<p class="my-3">Responsive image (Showing based on screen size)</p>
+	<pre><code class="border lang-html"><span class="hljs-tag">&lt;<span class="hljs-name">picture</span>&gt;</span>
+		<span class="hljs-tag">&lt;<span class="hljs-name">source</span> <span class="hljs-attr">media</span>=<span class="hljs-string">"(min-width:1024px)"</span> <span class="hljs-attr">srcset</span>=<span class="hljs-string">"600x800.png"</span>&gt;</span>
+		<span class="hljs-tag">&lt;<span class="hljs-name">source</span> <span class="hljs-attr">media</span>=<span class="hljs-string">"(min-width:620px)"</span> <span class="hljs-attr">srcset</span>=<span class="hljs-string">"400x600.png"</span>&gt;</span>
+		<span class="hljs-tag">&lt;<span class="hljs-name">img</span> <span class="hljs-attr">src</span>=<span class="hljs-string">"basic.png"</span> <span class="hljs-attr">alt</span>=<span class="hljs-string">"Flowers"</span> <span class="hljs-attr">style</span>=<span class="hljs-string">"width:auto;"</span>&gt;</span>
+	<span class="hljs-tag">&lt;/<span class="hljs-name">picture</span>&gt;</span>
+	</code></pre>
+			
+	<p class="my-3">Showing based on screen density</p>
+	<pre><code class="border lang-html">&lt;<span class="hljs-selector-tag">img</span> src=<span class="hljs-string">"img/600x400.png"</span> alt=<span class="hljs-string">"My photo"</span> <span class="hljs-attribute">width</span>=<span class="hljs-string">"600"</span> height=<span class="hljs-string">"400"</span> srcset=<span class="hljs-string">"img/600x400.png 1x, img/1200x800.png 2x"</span>&gt;</code></pre>
+
 
 	</div>  <!-- container.// -->
 </section>
 
-<section class="py-16 lg:py-20" id="about">
-	<div class="container mx-auto" style="max-width: 920px;">
-		<article class="article-wrap">
-			<h4 class="my-3">
-				What is placeholder image?
-			</h4>
-			<hr>
-			<p>Placeholder photos are used by designers or developers to visualize a design or layout before the final image is replaced.
-			</p>
-			<p>
-				A placeholder image is essentially a substitute image used in website or application design while the actual images are being created or are not yet available. They serve a few key purposes:   				
-			</p>
-			<ul class="list-check mt-4 mb-4">
-				<li>
-					<h6>Layout and Design:</h6> 
-					<p>Placeholder photos help visualize the final layout of your future website or app, ensuring that image spaces are properly allocated.
-						This allows designers and developers to test how the design will look with images of different sizes and aspect ratios. </p>
-				</li>
-				<li>
-					<h6>Performance:</h6>
-					<p>Using lightweight placeholder images can improve page loading speed, especially during development when high-resolution images might slow things down.</p>
-				</li>
-				<li>
-					<h6>Content Planning:</h6>
-					<p>They help to indicate where images will be placed, making it easier to plan the content and flow of the page.</p>
-				</li>
-				<li>
-					<h6>Testing Responsiveness:</h6>
-					<p>With the increasing importance of responsive design, designers need to ensure that images look good on all devices.
-						Placeholder images allow them to test how images will resize and adapt to different screen sizes.
-						</p>
-				</li>
-			</ul>
+<section class="py-16 lg:py-20 border-top  bg-neutral-50" id="about">
+	<div class="container">
 
-			
-			Feel free to <a class="link" href="mailto:info@placehold.net">give your feedback </a> on our placeholder images
-		</article>
+		<div class="row lg:gap-10">
+			<article class="lg:col-6 article-wrap">
+
+				<h4>What is placeholder image?</h4>
+
+				<hr>
+				<p>Placeholder photos are used by designers or developers to visualize a design or layout before the final image is replaced.
+				</p>
+				<p>
+					A placeholder image is essentially a substitute image used in website or application design while the actual images are being created or are not yet available. They serve a few key purposes:   				
+				</p>
+				<ul class="list-check mt-4 mb-4">
+					<li>
+						<h6>Layout and Design:</h6> 
+						<p>Placeholder photos help visualize the final layout of your future website or app, ensuring that image spaces are properly allocated.
+							This allows designers and developers to test how the design will look with images of different sizes and aspect ratios. </p>
+					</li>
+					<li>
+						<h6>Performance:</h6>
+						<p>Using lightweight placeholder images can improve page loading speed, especially during development when high-resolution images might slow things down.</p>
+					</li>
+					<li>
+						<h6>Content Planning:</h6>
+						<p>They help to indicate where images will be placed, making it easier to plan the content and flow of the page.</p>
+					</li>
+					<li>
+						<h6>Testing Responsiveness:</h6>
+						<p>With the increasing importance of responsive design, designers need to ensure that images look good on all devices.
+							Placeholder images allow them to test how images will resize and adapt to different screen sizes.
+							</p>
+					</li>
+				</ul>
+				Feel free to <a class="link" href="mailto:info@placehold.net">give your feedback </a> on our placeholder images
+			</article>
+			<aside class="lg:col-6">
+
+				<img src="basic.png" width="100%" alt="">
+
+			</aside>
+		</div>
 	</div>  <!-- container.// -->
 </section>
 
@@ -317,5 +295,85 @@
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/a11y-light.min.css">
 
 
+
+
+<!-- DIALOG BASIC start -->
+<dialog id="dialog_shape" class="mt-10">
+	<header class="dialog-header">
+    <h5>Placeholder</h5>
+    <button class="btn btn-icon" onclick="close_dialog(this)">
+      <svg viewBox="0 0 24 24" width="24" height="24" color="currentColor" fill="none">
+        <path d="M19.0005 4.99988L5.00049 18.9999M5.00049 4.99988L19.0005 18.9999" stroke="currentColor" stroke-width="2"></path>
+      </svg> 
+    </button> 
+  </header>
+  <div class="dialog-body">
+		<picture class="mb-4 max-w-full d-flex gap-3">
+			<div><img src="shape-400x400.svg"  width="100%" class="w-auto flex-1" alt="Placeholder image example"></div>
+			<div><img src="shape-400x400.svg"  width="100%" class="w-auto flex-1" alt="Placeholder image example"></div>
+			<div><img src="shape-400x400.svg"  width="100%" class="w-auto flex-1" alt="Placeholder image example"></div>
+		</picture>
+
+				<!-- links	 -->
+				<label for="" class="mb-2">Square </label>
+				<div class="d-flex mb-2" style="max-width: 600px;">
+					<span class="bg-neutral-200 min-w-auto w-auto readonly text-secondary form-control border-right-0 rounded-right-0">400x400</span>
+					<input id="url_1_shape" type="text" readonly class="form-control border-right-0 rounded-0" value="https://placehold.net/shape-400x400.png">
+					<button data-clipboard-action="copy" data-clipboard-target="#url_1_shape" class="btn btn-default text-primary rounded-left-0">Copy URL</button>
+				</div>
+
+				<div class="d-flex mb-7" style="max-width: 600px;">
+					<span class="bg-neutral-200 min-w-auto w-auto readonly text-secondary form-control border-right-0 rounded-right-0">600x600</span>
+					<input id="url_2_shape" type="text" readonly class="form-control border-right-0 rounded-0" value="https://placehold.net/shape-600x600.png">
+					<button data-clipboard-action="copy" data-clipboard-target="#url_2_shape" class="btn btn-default text-primary rounded-left-0">Copy URL</button>
+				</div>
+
+				<label for="" class="mb-2">Portrait (vertical)</label>
+				<div class="d-flex mb-2" style="max-width: 600px;">
+					<span class="bg-neutral-200 min-w-auto w-auto readonly text-secondary form-control border-right-0 rounded-right-0">400x600</span>
+					<input id="url_3_shape" type="text" readonly class="form-control border-right-0 rounded-0" value="https://placehold.net/shape-400x600.png">
+					<button data-clipboard-action="copy" data-clipboard-target="#url_3_shape" class="btn btn-default text-primary rounded-left-0">Copy URL</button>
+				</div>
+
+				<div class="d-flex mb-7" style="max-width: 600px;">
+					<span class="bg-neutral-200 min-w-auto w-auto readonly text-secondary form-control border-right-0 rounded-right-0">600x800</span>
+					<input id="url_4_shape" type="text" readonly class="form-control border-right-0 rounded-0" value="https://placehold.net/shape-600x800.png">
+					<button data-clipboard-action="copy" data-clipboard-target="#url_4_shape" class="btn btn-default text-primary rounded-left-0">Copy URL</button>
+				</div>
+
+				<label for="" class="mb-2">Landscape (wide)</label>
+				<div class="d-flex mb-2" style="max-width: 600px;">
+					<span class="bg-neutral-200 min-w-auto w-auto readonly text-secondary form-control border-right-0 rounded-right-0">600x400</span>
+					<input id="url_5_shape" type="text" readonly class="form-control border-right-0 rounded-0" value="https://placehold.net/shape-600x400.png">
+					<button data-clipboard-action="copy" data-clipboard-target="#url_5_shape" class="btn btn-default text-primary rounded-left-0">Copy URL</button>
+				</div>
+
+				<div class="d-flex" style="max-width: 600px;">
+					<span class="bg-neutral-200 min-w-auto w-auto readonly text-secondary form-control border-right-0 rounded-right-0">800x600</span>
+					<input id="url_6_shape" type="text" readonly class="form-control border-right-0 rounded-0" value="https://placehold.net/shape-800x600.png">
+					<button data-clipboard-action="copy" data-clipboard-target="#url_6_shape" class="btn btn-default text-primary rounded-left-0">Copy URL</button>
+				</div>
+				<!-- links .//end	 -->
+    
+			<div class="mt-3 pt-3 border-top d-flex gap-1">
+				<button class="btn btn-default" onclick="close_dialog(this)"> Close </button>
+			</div>
+  </div>
+</dialog>
+<!-- DIALOG BASIC end.// -->
+
+
+
+<script>
+  function open_dialog(dialog_id){
+    document.getElementById(dialog_id).showModal();
+  }
+
+  function close_dialog(btn_close){
+    let this_dialog = btn_close.closest('dialog');
+    this_dialog.close();
+  }
+
+</script>
 </body>
 </html>
