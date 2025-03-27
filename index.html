@@ -55,13 +55,13 @@
 			<div class="mx-auto mt-8"  style="max-width: 400px;">
 				
 				<div class="d-flex mb-2">
-					<input id="basic_svg" type="text" readonly class="form-control bg-white border-right-0  rounded-right-0" value="https://placehold.net/basic.svg">
-					<button data-clipboard-action="copy" data-clipboard-target="#basic_svg" class="btn btn-default text-primary rounded-left-0">Copy URL (SVG)</button>
+					<input id="default_svg" type="text" readonly class="form-control bg-white border-right-0  rounded-right-0" value="https://placehold.net/default.svg">
+					<button data-clipboard-action="copy" data-clipboard-target="#default_svg" class="btn btn-default text-primary rounded-left-0">Copy URL (SVG)</button>
 				</div>
 
 				<div class="d-flex mb-2">
-					<input id="basic_png" type="text" readonly class="form-control bg-white border-right-0 rounded-right-0" value="https://placehold.net/basic.png">
-					<button data-clipboard-action="copy" data-clipboard-target="#basic_png" class="btn btn-default text-primary rounded-left-0">Copy URL (PNG)</button>
+					<input id="default_png" type="text" readonly class="form-control bg-white border-right-0 rounded-right-0" value="https://placehold.net/default.png">
+					<button data-clipboard-action="copy" data-clipboard-target="#default_png" class="btn btn-default text-primary rounded-left-0">Copy URL (PNG)</button>
 				</div>
 				<p class="text-center text-secondary">Image size 600x600</p>
 			</div>
@@ -76,7 +76,7 @@
 
 		<div class="row gap-10 mb-10">
 			<aside class="md:col-6">
-				<img src="default.svg" width="100%"  class="mobile:mb-8" style="height: 100%; object-fit: cover;">
+				<img src="main.svg" width="100%"  class="mobile:mb-8" style="height: 100%; object-fit: cover;">
 			</aside>
 			<aside class="md:col-6">
 
@@ -139,32 +139,32 @@
 				</figcaption>
 			</figure>
 
-			<figure>
-				<img src="product.svg" alt="">
+			<figure onclick="open_dialog('dialog_product')">
+				<img src="product.svg" class="cursor-pointer hover:opacity-80 hover:border" alt="">
 				<figcaption class="mt-2">
-					<a href="#" class="link">Download (6 sizes)</a>
+					<a href="javascript:void(0)" class="link">Download (6 sizes)</a>
 				</figcaption>
 			</figure>
 
-			<figure>
-				<img src="building.svg" alt="">
+			<figure onclick="open_dialog('dialog_building')">
+				<img src="building.svg" class="cursor-pointer hover:opacity-80 hover:border" alt="">
 				<figcaption class="mt-2">
-					<a href="#" class="link">Download (6 sizes)</a>
+					<a href="javascript:void(0)" class="link">Download (6 sizes)</a>
 				</figcaption>
 			</figure>
 
 
-			<figure>
-				<img src="book.svg" alt="">
+			<figure onclick="open_dialog('dialog_book')">
+				<img src="book.svg" class="cursor-pointer hover:opacity-80 hover:border" alt="">
 				<figcaption class="mt-2">
-					<a href="#" class="link">Download (6 sizes)</a>
+					<a href="javascript:void(0)" class="link">Download (6 sizes)</a>
 				</figcaption>
 			</figure>
 
-			<figure>
-				<img src="map.png" alt="">
+			<figure onclick="open_dialog('dialog_map')">
+				<img src="map-400x400.png" class="cursor-pointer hover:opacity-80 hover:border" alt="">
 				<figcaption class="mt-2">
-					<a href="#" class="link">Download (6 sizes)</a>
+					<a href="javascript:void(0)" class="link">Download (5 sizes)</a>
 				</figcaption>
 			</figure>
 		</div>
@@ -178,35 +178,70 @@
 			<figure>
 				<img src="1.png" alt="">
 				<figcaption class="mt-2">
-					<a href="#" class="link">Download (6 sizes)</a>
+					<a href="#" class="link">Download (3 sizes)</a>
 				</figcaption>
 			</figure>
 
 			<figure>
 				<img src="2.png" alt="">
 				<figcaption class="mt-2">
-					<a href="#" class="link">Download  (6 sizes)</a>
+					<a href="#" class="link">Download  (3 sizes)</a>
 				</figcaption>
 			</figure>
 
 			<figure>
 				<img src="3.png" alt="">
 				<figcaption class="mt-2">
-					<a href="#" class="link">Download (6 sizes)</a>
+					<a href="#" class="link">Download (3 sizes)</a>
 				</figcaption>
 			</figure>
 
 			<figure>
 				<img src="4.png" alt="">
 				<figcaption class="mt-2">
-					<a href="#" class="link">Download (6 sizes)</a>
+					<a href="#" class="link">Download (3 sizes)</a>
 				</figcaption>
 			</figure>
 
 			<figure>
 				<img src="5.png" alt="">
 				<figcaption class="mt-2">
-					<a href="#" class="link">Download (6 sizes)</a>
+					<a href="#" class="link">Download (3 sizes)</a>
+				</figcaption>
+			</figure>
+
+			<figure>
+				<img src="6.png" alt="">
+				<figcaption class="mt-2">
+					<a href="#" class="link">Download (3 sizes)</a>
+				</figcaption>
+			</figure>
+
+			<figure>
+				<img src="7.png" alt="">
+				<figcaption class="mt-2">
+					<a href="#" class="link">Download (3 sizes)</a>
+				</figcaption>
+			</figure>
+
+			<figure>
+				<img src="8.png" alt="">
+				<figcaption class="mt-2">
+					<a href="#" class="link">Download (3 sizes)</a>
+				</figcaption>
+			</figure>
+
+			<figure>
+				<img src="9.png" alt="">
+				<figcaption class="mt-2">
+					<a href="#" class="link">Download (3 sizes)</a>
+				</figcaption>
+			</figure>
+
+			<figure>
+				<img src="10.png" alt="">
+				<figcaption class="mt-2">
+					<a href="#" class="link">Download (3 sizes)</a>
 				</figcaption>
 			</figure>
 			
@@ -218,11 +253,10 @@
 
 	<p class="my-3">Responsive image (Showing based on screen size)</p>
 	<pre><code class="border lang-html"><span class="hljs-tag">&lt;<span class="hljs-name">picture</span>&gt;</span>
-		<span class="hljs-tag">&lt;<span class="hljs-name">source</span> <span class="hljs-attr">media</span>=<span class="hljs-string">"(min-width:1024px)"</span> <span class="hljs-attr">srcset</span>=<span class="hljs-string">"600x800.png"</span>&gt;</span>
-		<span class="hljs-tag">&lt;<span class="hljs-name">source</span> <span class="hljs-attr">media</span>=<span class="hljs-string">"(min-width:620px)"</span> <span class="hljs-attr">srcset</span>=<span class="hljs-string">"400x600.png"</span>&gt;</span>
-		<span class="hljs-tag">&lt;<span class="hljs-name">img</span> <span class="hljs-attr">src</span>=<span class="hljs-string">"basic.png"</span> <span class="hljs-attr">alt</span>=<span class="hljs-string">"Flowers"</span> <span class="hljs-attr">style</span>=<span class="hljs-string">"width:auto;"</span>&gt;</span>
-	<span class="hljs-tag">&lt;/<span class="hljs-name">picture</span>&gt;</span>
-	</code></pre>
+	<span class="hljs-tag">&lt;<span class="hljs-name">source</span> <span class="hljs-attr">media</span>=<span class="hljs-string">"(min-width:1024px)"</span> <span class="hljs-attr">srcset</span>=<span class="hljs-string">"600x800.png"</span>&gt;</span>
+	<span class="hljs-tag">&lt;<span class="hljs-name">source</span> <span class="hljs-attr">media</span>=<span class="hljs-string">"(min-width:620px)"</span> <span class="hljs-attr">srcset</span>=<span class="hljs-string">"400x600.png"</span>&gt;</span>
+	<span class="hljs-tag">&lt;<span class="hljs-name">img</span> <span class="hljs-attr">src</span>=<span class="hljs-string">"default.png"</span> <span class="hljs-attr">alt</span>=<span class="hljs-string">"Flowers"</span> <span class="hljs-attr">style</span>=<span class="hljs-string">"width:auto;"</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">picture</span>&gt;</span></code></pre>
 			
 	<p class="my-3">Showing based on screen density</p>
 	<pre><code class="border lang-html">&lt;<span class="hljs-selector-tag">img</span> src=<span class="hljs-string">"img/600x400.png"</span> alt=<span class="hljs-string">"My photo"</span> <span class="hljs-attribute">width</span>=<span class="hljs-string">"600"</span> height=<span class="hljs-string">"400"</span> srcset=<span class="hljs-string">"img/600x400.png 1x, img/1200x800.png 2x"</span>&gt;</code></pre>
@@ -270,7 +304,7 @@
 			</article>
 			<aside class="lg:col-6">
 
-				<img src="basic.png" width="100%" alt="">
+				<img src="default.png" width="100%" alt="">
 
 			</aside>
 		</div>
@@ -297,7 +331,7 @@
 
 
 
-<!-- DIALOG BASIC start -->
+<!-- DIALOG SHAPE start -->
 <dialog id="dialog_shape" class="mt-10">
 	<header class="dialog-header">
     <h5>Placeholder</h5>
@@ -308,10 +342,9 @@
     </button> 
   </header>
   <div class="dialog-body">
-		<picture class="mb-4 max-w-full d-flex gap-3">
-			<div><img src="shape-400x400.svg"  width="100%" class="w-auto flex-1" alt="Placeholder image example"></div>
-			<div><img src="shape-400x400.svg"  width="100%" class="w-auto flex-1" alt="Placeholder image example"></div>
-			<div><img src="shape-400x400.svg"  width="100%" class="w-auto flex-1" alt="Placeholder image example"></div>
+		
+		<picture class="mb-4 d-block max-w-full">
+			<img src="shape-dialog.png" width="100%" alt="">		
 		</picture>
 
 				<!-- links	 -->
@@ -322,10 +355,16 @@
 					<button data-clipboard-action="copy" data-clipboard-target="#url_1_shape" class="btn btn-default text-primary rounded-left-0">Copy URL</button>
 				</div>
 
-				<div class="d-flex mb-7" style="max-width: 600px;">
+				<div class="d-flex mb-2" style="max-width: 600px;">
 					<span class="bg-neutral-200 min-w-auto w-auto readonly text-secondary form-control border-right-0 rounded-right-0">600x600</span>
 					<input id="url_2_shape" type="text" readonly class="form-control border-right-0 rounded-0" value="https://placehold.net/shape-600x600.png">
 					<button data-clipboard-action="copy" data-clipboard-target="#url_2_shape" class="btn btn-default text-primary rounded-left-0">Copy URL</button>
+				</div>
+
+				<div class="d-flex mb-7" style="max-width: 600px;">
+					<span class="bg-neutral-200 min-w-auto w-auto readonly text-secondary form-control border-right-0 rounded-right-0">600x600</span>
+					<input id="url_7_shape" type="text" readonly class="form-control border-right-0 rounded-0" value="https://placehold.net/shape.svg">
+					<button data-clipboard-action="copy" data-clipboard-target="#url_7_shape" class="btn btn-default text-primary rounded-left-0">Copy URL (SVG)</button>
 				</div>
 
 				<label for="" class="mb-2">Portrait (vertical)</label>
@@ -355,13 +394,285 @@
 				</div>
 				<!-- links .//end	 -->
     
-			<div class="mt-3 pt-3 border-top d-flex gap-1">
+			<div class="mt-4 pt-4 border-top d-flex gap-1">
 				<button class="btn btn-default" onclick="close_dialog(this)"> Close </button>
 			</div>
   </div>
 </dialog>
-<!-- DIALOG BASIC end.// -->
+<!-- DIALOG SHAPE end.// -->
 
+
+
+
+
+<!-- DIALOG PRODUCT start -->
+<dialog id="dialog_product" class="mt-10">
+	<header class="dialog-header">
+    <h5>Placeholder</h5>
+    <button class="btn btn-icon" onclick="close_dialog(this)">
+      <svg viewBox="0 0 24 24" width="24" height="24" color="currentColor" fill="none">
+        <path d="M19.0005 4.99988L5.00049 18.9999M5.00049 4.99988L19.0005 18.9999" stroke="currentColor" stroke-width="2"></path>
+      </svg> 
+    </button> 
+  </header>
+  <div class="dialog-body">
+		<picture class="mb-4 d-block max-w-full">
+			<img src="product-dialog.png" width="100%" alt="">		
+		</picture>
+
+				<!-- links	 -->
+				<label for="" class="mb-2">Square </label>
+				<div class="d-flex mb-2" style="max-width: 600px;">
+					<span class="bg-neutral-200 min-w-auto w-auto readonly text-secondary form-control border-right-0 rounded-right-0">400x400</span>
+					<input id="url_1_product" type="text" readonly class="form-control border-right-0 rounded-0" value="https://placehold.net/product-400x400.png">
+					<button data-clipboard-action="copy" data-clipboard-target="#url_1_product" class="btn btn-default text-primary rounded-left-0">Copy URL</button>
+				</div>
+
+				<div class="d-flex mb-2" style="max-width: 600px;">
+					<span class="bg-neutral-200 min-w-auto w-auto readonly text-secondary form-control border-right-0 rounded-right-0">600x600</span>
+					<input id="url_2_product" type="text" readonly class="form-control border-right-0 rounded-0" value="https://placehold.net/product-600x600.png">
+					<button data-clipboard-action="copy" data-clipboard-target="#url_2_product" class="btn btn-default text-primary rounded-left-0">Copy URL</button>
+				</div>
+
+				<div class="d-flex mb-7" style="max-width: 600px;">
+					<span class="bg-neutral-200 min-w-auto w-auto readonly text-secondary form-control border-right-0 rounded-right-0">600x600</span>
+					<input id="url_7_product" type="text" readonly class="form-control border-right-0 rounded-0" value="https://placehold.net/product.svg">
+					<button data-clipboard-action="copy" data-clipboard-target="#url_7_product" class="btn btn-default text-primary rounded-left-0">Copy URL (SVG)</button>
+				</div>
+
+				<label for="" class="mb-2">Portrait (vertical)</label>
+				<div class="d-flex mb-2" style="max-width: 600px;">
+					<span class="bg-neutral-200 min-w-auto w-auto readonly text-secondary form-control border-right-0 rounded-right-0">400x600</span>
+					<input id="url_3_product" type="text" readonly class="form-control border-right-0 rounded-0" value="https://placehold.net/product-400x600.png">
+					<button data-clipboard-action="copy" data-clipboard-target="#url_3_product" class="btn btn-default text-primary rounded-left-0">Copy URL</button>
+				</div>
+
+				<div class="d-flex mb-7" style="max-width: 600px;">
+					<span class="bg-neutral-200 min-w-auto w-auto readonly text-secondary form-control border-right-0 rounded-right-0">600x800</span>
+					<input id="url_4_product" type="text" readonly class="form-control border-right-0 rounded-0" value="https://placehold.net/product-600x800.png">
+					<button data-clipboard-action="copy" data-clipboard-target="#url_4_product" class="btn btn-default text-primary rounded-left-0">Copy URL</button>
+				</div>
+				
+
+				<label for="" class="mb-2">Landscape (wide)</label>
+				<div class="d-flex mb-2" style="max-width: 600px;">
+					<span class="bg-neutral-200 min-w-auto w-auto readonly text-secondary form-control border-right-0 rounded-right-0">600x400</span>
+					<input id="url_5_product" type="text" readonly class="form-control border-right-0 rounded-0" value="https://placehold.net/product-600x400.png">
+					<button data-clipboard-action="copy" data-clipboard-target="#url_5_product" class="btn btn-default text-primary rounded-left-0">Copy URL</button>
+				</div>
+
+				<div class="d-flex" style="max-width: 600px;">
+					<span class="bg-neutral-200 min-w-auto w-auto readonly text-secondary form-control border-right-0 rounded-right-0">800x600</span>
+					<input id="url_6_product" type="text" readonly class="form-control border-right-0 rounded-0" value="https://placehold.net/product-800x600.png">
+					<button data-clipboard-action="copy" data-clipboard-target="#url_6_product" class="btn btn-default text-primary rounded-left-0">Copy URL</button>
+				</div>
+				<!-- links .//end	 -->
+    
+			<div class="mt-4 pt-4 border-top d-flex gap-1">
+				<button class="btn btn-default" onclick="close_dialog(this)"> Close </button>
+			</div>
+  </div>
+</dialog>
+<!-- DIALOG PRODUCT end.// -->
+
+
+
+<!-- DIALOG BUILDING start -->
+<dialog id="dialog_building" class="mt-10">
+	<header class="dialog-header">
+    <h5>Placeholder</h5>
+    <button class="btn btn-icon" onclick="close_dialog(this)">
+      <svg viewBox="0 0 24 24" width="24" height="24" color="currentColor" fill="none">
+        <path d="M19.0005 4.99988L5.00049 18.9999M5.00049 4.99988L19.0005 18.9999" stroke="currentColor" stroke-width="2"></path>
+      </svg> 
+    </button> 
+  </header>
+  <div class="dialog-body">
+		<picture class="mb-4 d-block max-w-full">
+			<img src="building-dialog.png" width="100%" alt="">		
+		</picture>
+
+				<!-- links	 -->
+				<label for="" class="mb-2">Square </label>
+				<div class="d-flex mb-2" style="max-width: 600px;">
+					<span class="bg-neutral-200 min-w-auto w-auto readonly text-secondary form-control border-right-0 rounded-right-0">400x400</span>
+					<input id="url_1_building" type="text" readonly class="form-control border-right-0 rounded-0" value="https://placehold.net/building-400x400.png">
+					<button data-clipboard-action="copy" data-clipboard-target="#url_1_building" class="btn btn-default text-primary rounded-left-0">Copy URL</button>
+				</div>
+
+				<div class="d-flex mb-2" style="max-width: 600px;">
+					<span class="bg-neutral-200 min-w-auto w-auto readonly text-secondary form-control border-right-0 rounded-right-0">600x600</span>
+					<input id="url_2_building" type="text" readonly class="form-control border-right-0 rounded-0" value="https://placehold.net/building-600x600.png">
+					<button data-clipboard-action="copy" data-clipboard-target="#url_2_building" class="btn btn-default text-primary rounded-left-0">Copy URL</button>
+				</div>
+
+				<div class="d-flex mb-7" style="max-width: 600px;">
+					<span class="bg-neutral-200 min-w-auto w-auto readonly text-secondary form-control border-right-0 rounded-right-0">600x600</span>
+					<input id="url_7_building" type="text" readonly class="form-control border-right-0 rounded-0" value="https://placehold.net/building.svg">
+					<button data-clipboard-action="copy" data-clipboard-target="#url_7_building" class="btn btn-default text-primary rounded-left-0">Copy URL (SVG)</button>
+				</div>
+
+				<label for="" class="mb-2">Portrait (vertical)</label>
+				<div class="d-flex mb-2" style="max-width: 600px;">
+					<span class="bg-neutral-200 min-w-auto w-auto readonly text-secondary form-control border-right-0 rounded-right-0">400x600</span>
+					<input id="url_3_building" type="text" readonly class="form-control border-right-0 rounded-0" value="https://placehold.net/building-400x600.png">
+					<button data-clipboard-action="copy" data-clipboard-target="#url_3_building" class="btn btn-default text-primary rounded-left-0">Copy URL</button>
+				</div>
+
+				<div class="d-flex mb-7" style="max-width: 600px;">
+					<span class="bg-neutral-200 min-w-auto w-auto readonly text-secondary form-control border-right-0 rounded-right-0">600x800</span>
+					<input id="url_4_building" type="text" readonly class="form-control border-right-0 rounded-0" value="https://placehold.net/building-600x800.png">
+					<button data-clipboard-action="copy" data-clipboard-target="#url_4_building" class="btn btn-default text-primary rounded-left-0">Copy URL</button>
+				</div>
+
+				<label for="" class="mb-2">Landscape (wide)</label>
+				<div class="d-flex mb-2" style="max-width: 600px;">
+					<span class="bg-neutral-200 min-w-auto w-auto readonly text-secondary form-control border-right-0 rounded-right-0">600x400</span>
+					<input id="url_5_building" type="text" readonly class="form-control border-right-0 rounded-0" value="https://placehold.net/building-600x400.png">
+					<button data-clipboard-action="copy" data-clipboard-target="#url_5_building" class="btn btn-default text-primary rounded-left-0">Copy URL</button>
+				</div>
+
+				<div class="d-flex" style="max-width: 600px;">
+					<span class="bg-neutral-200 min-w-auto w-auto readonly text-secondary form-control border-right-0 rounded-right-0">800x600</span>
+					<input id="url_6_building" type="text" readonly class="form-control border-right-0 rounded-0" value="https://placehold.net/building-800x600.png">
+					<button data-clipboard-action="copy" data-clipboard-target="#url_6_building" class="btn btn-default text-primary rounded-left-0">Copy URL</button>
+				</div>
+				<!-- links .//end	 -->
+    
+			<div class="mt-4 pt-4 border-top d-flex gap-1">
+				<button class="btn btn-default" onclick="close_dialog(this)"> Close </button>
+			</div>
+  </div>
+</dialog>
+<!-- DIALOG BUILDING end.// -->
+
+
+
+
+<!-- DIALOG BOOK start -->
+<dialog id="dialog_book" class="mt-10">
+	<header class="dialog-header">
+    <h5>Placeholder</h5>
+    <button class="btn btn-icon" onclick="close_dialog(this)">
+      <svg viewBox="0 0 24 24" width="24" height="24" color="currentColor" fill="none">
+        <path d="M19.0005 4.99988L5.00049 18.9999M5.00049 4.99988L19.0005 18.9999" stroke="currentColor" stroke-width="2"></path>
+      </svg> 
+    </button> 
+  </header>
+  <div class="dialog-body">
+		<picture class="mb-4 d-block max-w-full">
+			<img src="book-dialog.png" width="100%" alt="">		
+		</picture>
+
+				<!-- links	 -->
+				<label for="" class="mb-2">Square </label>
+				<div class="d-flex mb-2" style="max-width: 600px;">
+					<span class="bg-neutral-200 min-w-auto w-auto readonly text-secondary form-control border-right-0 rounded-right-0">400x400</span>
+					<input id="url_1_book" type="text" readonly class="form-control border-right-0 rounded-0" value="https://placehold.net/book-400x400.png">
+					<button data-clipboard-action="copy" data-clipboard-target="#url_1_book" class="btn btn-default text-primary rounded-left-0">Copy URL</button>
+				</div>
+
+				<div class="d-flex mb-2" style="max-width: 600px;">
+					<span class="bg-neutral-200 min-w-auto w-auto readonly text-secondary form-control border-right-0 rounded-right-0">600x600</span>
+					<input id="url_2_book" type="text" readonly class="form-control border-right-0 rounded-0" value="https://placehold.net/book-600x600.png">
+					<button data-clipboard-action="copy" data-clipboard-target="#url_2_book" class="btn btn-default text-primary rounded-left-0">Copy URL</button>
+				</div>
+
+				<div class="d-flex mb-7" style="max-width: 600px;">
+					<span class="bg-neutral-200 min-w-auto w-auto readonly text-secondary form-control border-right-0 rounded-right-0">600x600</span>
+					<input id="url_7_book" type="text" readonly class="form-control border-right-0 rounded-0" value="https://placehold.net/book.svg">
+					<button data-clipboard-action="copy" data-clipboard-target="#url_7_book" class="btn btn-default text-primary rounded-left-0">Copy URL (SVG)</button>
+				</div>
+
+				<label for="" class="mb-2">Portrait (vertical)</label>
+				<div class="d-flex mb-2" style="max-width: 600px;">
+					<span class="bg-neutral-200 min-w-auto w-auto readonly text-secondary form-control border-right-0 rounded-right-0">400x600</span>
+					<input id="url_3_book" type="text" readonly class="form-control border-right-0 rounded-0" value="https://placehold.net/book-400x600.png">
+					<button data-clipboard-action="copy" data-clipboard-target="#url_3_book" class="btn btn-default text-primary rounded-left-0">Copy URL</button>
+				</div>
+
+				<div class="d-flex mb-7" style="max-width: 600px;">
+					<span class="bg-neutral-200 min-w-auto w-auto readonly text-secondary form-control border-right-0 rounded-right-0">600x800</span>
+					<input id="url_4_book" type="text" readonly class="form-control border-right-0 rounded-0" value="https://placehold.net/book-600x800.png">
+					<button data-clipboard-action="copy" data-clipboard-target="#url_4_book" class="btn btn-default text-primary rounded-left-0">Copy URL</button>
+				</div>
+
+				<label for="" class="mb-2">Landscape (wide)</label>
+				<div class="d-flex mb-2" style="max-width: 600px;">
+					<span class="bg-neutral-200 min-w-auto w-auto readonly text-secondary form-control border-right-0 rounded-right-0">600x400</span>
+					<input id="url_5_book" type="text" readonly class="form-control border-right-0 rounded-0" value="https://placehold.net/book-600x400.png">
+					<button data-clipboard-action="copy" data-clipboard-target="#url_5_book" class="btn btn-default text-primary rounded-left-0">Copy URL</button>
+				</div>
+
+				<div class="d-flex" style="max-width: 600px;">
+					<span class="bg-neutral-200 min-w-auto w-auto readonly text-secondary form-control border-right-0 rounded-right-0">800x600</span>
+					<input id="url_6_book" type="text" readonly class="form-control border-right-0 rounded-0" value="https://placehold.net/book-800x600.png">
+					<button data-clipboard-action="copy" data-clipboard-target="#url_6_book" class="btn btn-default text-primary rounded-left-0">Copy URL</button>
+				</div>
+				<!-- links .//end	 -->
+    
+			<div class="mt-4 pt-4 border-top d-flex gap-1">
+				<button class="btn btn-default" onclick="close_dialog(this)"> Close </button>
+			</div>
+  </div>
+</dialog>
+<!-- DIALOG BOOK end.// -->
+
+
+
+<!-- DIALOG MAP start -->
+<dialog id="dialog_map" class="mt-10">
+	<header class="dialog-header">
+    <h5>Placeholder</h5>
+    <button class="btn btn-icon" onclick="close_dialog(this)">
+      <svg viewBox="0 0 24 24" width="24" height="24" color="currentColor" fill="none">
+        <path d="M19.0005 4.99988L5.00049 18.9999M5.00049 4.99988L19.0005 18.9999" stroke="currentColor" stroke-width="2"></path>
+      </svg> 
+    </button> 
+  </header>
+  <div class="dialog-body">
+		<picture class="mb-4 d-block max-w-full">
+			<img src="map-dialog.png" width="100%" alt="">		
+		</picture>
+
+				<!-- links	 -->
+				<div class="d-flex mb-2" style="max-width: 600px;">
+					<span class="bg-neutral-200 min-w-auto w-auto readonly text-secondary form-control border-right-0 rounded-right-0">400x400</span>
+					<input id="url_1_map" type="text" readonly class="form-control border-right-0 rounded-0" value="https://placehold.net/map-400x400.png">
+					<button data-clipboard-action="copy" data-clipboard-target="#url_1_map" class="btn btn-default text-primary rounded-left-0">Copy URL</button>
+				</div>
+
+				<div class="d-flex mb-2" style="max-width: 600px;">
+					<span class="bg-neutral-200 min-w-auto w-auto readonly text-secondary form-control border-right-0 rounded-right-0">600x600</span>
+					<input id="url_2_map" type="text" readonly class="form-control border-right-0 rounded-0" value="https://placehold.net/map-600x600.png">
+					<button data-clipboard-action="copy" data-clipboard-target="#url_2_map" class="btn btn-default text-primary rounded-left-0">Copy URL</button>
+				</div>
+
+				<div class="d-flex mb-2" style="max-width: 600px;">
+					<span class="bg-neutral-200 min-w-auto w-auto readonly text-secondary form-control border-right-0 rounded-right-0">400x600</span>
+					<input id="url_3_map" type="text" readonly class="form-control border-right-0 rounded-0" value="https://placehold.net/map-400x600.png">
+					<button data-clipboard-action="copy" data-clipboard-target="#url_3_map" class="btn btn-default text-primary rounded-left-0">Copy URL</button>
+				</div>
+
+				<div class="d-flex mb-2" style="max-width: 600px;">
+					<span class="bg-neutral-200 min-w-auto w-auto readonly text-secondary form-control border-right-0 rounded-right-0">600x400</span>
+					<input id="url_5_map" type="text" readonly class="form-control border-right-0 rounded-0" value="https://placehold.net/map-600x400.png">
+					<button data-clipboard-action="copy" data-clipboard-target="#url_5_map" class="btn btn-default text-primary rounded-left-0">Copy URL</button>
+				</div>
+
+				<div class="d-flex mb-2" style="max-width: 600px;">
+					<span class="bg-neutral-200 min-w-auto w-auto readonly text-secondary form-control border-right-0 rounded-right-0">1200x600</span>
+					<input id="url_6_map" type="text" readonly class="form-control border-right-0 rounded-0" value="https://placehold.net/map-1200x600.png">
+					<button data-clipboard-action="copy" data-clipboard-target="#url_6_map" class="btn btn-default text-primary rounded-left-0">Copy URL</button>
+				</div>
+				<!-- links .//end	 -->
+    
+			<div class="mt-4 pt-4 border-top d-flex gap-1">
+				<button class="btn btn-default" onclick="close_dialog(this)"> Close </button>
+			</div>
+  </div>
+</dialog>
+<!-- DIALOG MAP end.// -->
 
 
 <script>

@@ -1,6 +1,15 @@
 
 //
 // Here you can write own css for specific layout structure
-// If you have page spacific styles (or styles for only some component), put them into same page only.
-// Do NOT add every small styles as global style. 
-// You can add extra css into <body> or <head> if those styles used only in few places.
+
+
+.tabs-wrap{max-width:720px}
+.segmented-control input{display: none;}
+.tab-content{display:none; padding-top:1rem; margin-bottom:1rem}
+.segmented-control:has(.segmented-item:nth-of-type(1) input:checked) ~ .tab-content:nth-of-type(1),
+.segmented-control:has(.segmented-item:nth-of-type(2) input:checked) ~ .tab-content:nth-of-type(2),
+.segmented-control:has(.segmented-item:nth-of-type(3) input:checked) ~ .tab-content:nth-of-type(3),
+.segmented-control:has(.segmented-item:nth-of-type(4) input:checked) ~ .tab-content:nth-of-type(4),
+.segmented-control:has(.segmented-item:nth-of-type(5) input:checked) ~ .tab-content:nth-of-type(5){
+  display: block;
+}
